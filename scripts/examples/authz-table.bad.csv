@@ -1,0 +1,12 @@
+endpoint,rule,evidence,status
+GET /orders/{id},authn,orders/views.py:61,PASS
+GET /orders/{id},ownership,orders/views.py:61,PASS
+GET /orders/{id},owner,orders/views.py:61,pass
+PATCH /orders/{id},authn,,PASS
+PATCH /orders/{id},role,frontend/components/OrderEditor.tsx:40,PASS
+GET /admin/users,authn,admin/views.py:12,PASS
+POST /admin/users/{id}/reset,authn,admin/views.py:30,FAIL
+GET /reports/{tenant}/export,authn,reports/views.py:9,PASS
+GET /reports/{tenant}/export,authn,reports/views.py:9,PASS
+GET /files/{path},authn,files/views.py:500,PASS
+GET /health,authn,app/main.py:9,looks fine
